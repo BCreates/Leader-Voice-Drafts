@@ -1,5 +1,7 @@
 # leader-voice-drafts
 
+![Leader Voice Drafts](docs/social-preview.png)
+
 Turns public material about a family business leader into **3 LinkedIn post drafts in that leader's own voice**, for a human editor to review. Nothing is ever posted automatically.
 
 ## Setup in 3 steps
