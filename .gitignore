@@ -1,0 +1,17 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# outputs and fetch cache
+leaders/*/output/
+leaders/*/.cache/
+output/
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
